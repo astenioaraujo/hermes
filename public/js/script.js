@@ -43,7 +43,8 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  /* Menu mobile */
+  /* Menu mobile — páginas de link direto (cadastro de frotista) não têm menu */
+  if (toggle && menu) {
   toggle.addEventListener('click', function () {
     var open = toggle.getAttribute('aria-expanded') === 'true';
     toggle.setAttribute('aria-expanded', String(!open));
@@ -58,6 +59,7 @@
       menu.hidden = true;
     }
   });
+  }
 
   /* Entrada dos blocos conforme entram na tela */
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

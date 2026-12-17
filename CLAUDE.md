@@ -266,3 +266,26 @@ basta apagar o arquivo.
 linha abaixo de ~1090px (já quebrava "Como funciona"/"Quem conduz" em duas
 linhas entre 821 e 1055px antes dele). O menu de celular (☰) passou a assumir
 abaixo de **1100px** em vez de 820, e os links do menu não quebram mais linha.
+
+## Cadastro de frotistas da Rede Lucena (`public/frotistas/index.html`, 17/12/2026)
+
+Endereço **www.inovai.com.br/frotistas** — página da Rede Lucena (cliente),
+não da Inovai. Só se chega pelo link do post da Lucena no Instagram: fora do
+menu, fora do rodapé das outras páginas e com `noindex`.
+
+- Campos ditados pelo Astênio, os mesmos que o cadastro de crédito do MATRX
+  pede (mas o MATRX não é usado): CNPJ (com conferência dos dígitos), razão
+  social, "Descreva a sua frota" (texto livre: "2 Kombis, 3 caminhões"),
+  consumo mensal em litros e tipo de combustível (texto livre), pessoa de
+  contato e WhatsApp obrigatórios; telefone e e-mail opcionais.
+- Envio pelo Web3Forms, nada gravado. **O e-mail de destino é o do contas a
+  receber da Lucena**: a `access_key` do HTML tem de ser a gerada para esse
+  e-mail (enquanto não vier, está a chave da Inovai e os cadastros caem na
+  caixa do Astênio). Após o envio, aviso de que alguém da Rede Lucena entra em
+  contato.
+- Cores da marca Lucena (verde `#0b6b35`, vermelho `#d7141d`), presas em
+  `body.lucena` no fim do `styles.css`. Textos e benefícios tirados da arte do
+  Instagram, que fica em `img/frotistas/arte-frotista.*` ao lado do texto no
+  desktop e some no celular.
+- Página sem menu: o `script.js` só liga o menu mobile se `#navToggle` existir.
+- O `app.py` local passou a abrir `pasta/index.html` como o Render faz.

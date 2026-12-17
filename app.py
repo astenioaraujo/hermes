@@ -18,6 +18,15 @@ def home():
     return send_from_directory("public", "index.html")
 
 
+@app.route("/<pasta>")
+@app.route("/<pasta>/")
+def pasta_index(pasta):
+    """Como o Render: /frotistas abre public/frotistas/index.html."""
+    if os.path.isfile(os.path.join("public", pasta, "index.html")):
+        return send_from_directory(os.path.join("public", pasta), "index.html")
+    return send_from_directory("public", pasta)
+
+
 @app.route("/saude")
 def saude():
     """Endpoint simples para checar se o serviço está no ar."""

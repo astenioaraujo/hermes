@@ -1556,3 +1556,65 @@ figure.hero__citacao figcaption span{
   text-transform:uppercase; color:var(--vinho);
 }
 .materia__fonte cite{ font-style:italic; color:var(--text); }
+
+/* ---------- Frotistas da Rede Lucena (/frotistas) ----------
+   Página da Lucena, não da Inovai: as cores são as da marca dela (verde e
+   vermelho do posto). Tudo preso em body.lucena para não vazar no site. */
+.lucena{ --lucena-verde:#0b6b35; --lucena-vermelho:#d7141d; }
+.lucena__marca img{ width:auto; height:52px; }
+.lucena .nav__cta.lucena__cta{ display:inline-flex; margin-left:auto; background:var(--lucena-vermelho); color:#fff; }
+
+.lucena-btn{
+  background:var(--lucena-vermelho); color:#fff;
+  font-weight:700; letter-spacing:.01em;
+  padding:16px 32px;
+}
+.lucena-btn:hover{ background:#b80f17; color:#fff; }
+
+.lucena .eyebrow{ color:var(--lucena-verde); }
+.lucena h1, .lucena h2{ color:var(--lucena-verde); }
+.lucena .req{ color:var(--lucena-vermelho); }
+
+.lucena-hero__grade{
+  display:grid;
+  grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);
+  gap:clamp(32px,5vw,72px);
+  align-items:center;
+}
+.lucena-hero h1{ font-size:clamp(2.2rem,5vw,3.6rem); line-height:1.05; letter-spacing:-.03em; margin:0 0 18px; }
+.lucena-hero__postos{ font-size:1.1rem; margin:0 0 22px; }
+.lucena-hero__postos strong{ color:var(--lucena-vermelho); }
+
+.lucena-vantagens{ list-style:none; margin:0 0 30px; padding:0; display:grid; gap:10px; }
+.lucena-vantagens li{
+  display:flex; align-items:center; gap:12px;
+  font-weight:600; font-size:1.02rem;
+}
+.lucena-vantagens li::before{
+  content:"✓";
+  flex:0 0 auto;
+  width:26px; height:26px;
+  display:inline-flex; align-items:center; justify-content:center;
+  border-radius:50%;
+  background:var(--lucena-verde); color:#fff;
+  font-size:.85rem; font-weight:700;
+}
+
+.lucena-hero__arte{ margin:0; }
+.lucena-hero__arte img{
+  width:100%; height:auto; display:block;
+  border-radius:18px;
+  box-shadow:0 24px 60px rgba(0,0,0,.18);
+}
+
+#cadastro h2, #cadastro > .wrap > .lead{ text-align:center; }
+#cadastro h2{ margin-bottom:12px; }
+#cadastro > .wrap > .lead{ max-width:none; }
+
+/* No celular a arte sai: quem chega do Instagram já viu a arte e vem para
+   se cadastrar — o formulário fica logo abaixo dos benefícios */
+@media (max-width:820px){
+  .lucena-hero__grade{ grid-template-columns:1fr; }
+  .lucena-hero__arte{ display:none; }
+  .lucena-btn{ width:100%; text-align:center; }
+}
