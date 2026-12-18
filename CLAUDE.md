@@ -279,9 +279,8 @@ menu, fora do rodapé das outras páginas e com `noindex`.
   consumo mensal em litros e tipo de combustível (texto livre), pessoa de
   contato e WhatsApp obrigatórios; telefone e e-mail opcionais.
 - Envio pelo Web3Forms, nada gravado. **O e-mail de destino é o do contas a
-  receber da Lucena**: a `access_key` do HTML tem de ser a gerada para esse
-  e-mail (enquanto não vier, está a chave da Inovai e os cadastros caem na
-  caixa do Astênio). Após o envio, aviso de que alguém da Rede Lucena entra em
+  receber da Lucena**: a `access_key` desta página é própria (trocada em
+  18/12/2026), diferente da chave da Inovai usada nos outros formulários. Após o envio, aviso de que alguém da Rede Lucena entra em
   contato.
 - Cores da marca Lucena (verde `#0b6b35`, vermelho `#d7141d`), presas em
   `body.lucena` no fim do `styles.css`. Textos e benefícios tirados da arte do
