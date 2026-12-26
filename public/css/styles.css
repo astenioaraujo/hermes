@@ -866,6 +866,7 @@ figure.hero__citacao figcaption span{
 /* Pontos */
 .carrossel__pontos{
   display:flex; justify-content:center; flex-wrap:wrap;
+  gap:6px;  /* a bolinha ativa cresce 1.35× e não pode invadir a vizinha */
   margin-top:16px;
 }
 .carrossel__pontos button{
