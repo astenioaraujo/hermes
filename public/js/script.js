@@ -134,7 +134,7 @@
     }
     // Só o slide visível recebe foco na navegação por teclado
     for (var s = 0; s < total; s++) {
-      slides[s].setAttribute('aria-hidden', String(s !== atual));
+      slides[s].inert = s !== atual;
     }
   }
 

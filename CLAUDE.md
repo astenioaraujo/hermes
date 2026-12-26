@@ -288,3 +288,18 @@ menu, fora do rodapé das outras páginas e com `noindex`.
   desktop e some no celular.
 - Página sem menu: o `script.js` só liga o menu mobile se `#navToggle` existir.
 - O `app.py` local passou a abrir `pasta/index.html` como o Render faz.
+
+## Google / SEO (26/12/2026)
+
+- Toda página de `public/` leva no `<head>`: `canonical` (com `www` e `.html`),
+  Open Graph e dados estruturados (`application/ld+json`). A ficha da empresa
+  (`ProfessionalService`) fica só na home. Matéria nova: o modelo já traz tudo,
+  é só trocar os `{{...}}`
+  (`{{IMAGEM}}` é o caminho a partir da raiz, ex.: `img/blog/foto.jpg`).
+- **Página ou matéria nova entra também no `public/sitemap.xml`.** A
+  `/frotistas` fica de fora de propósito (`noindex`).
+- `consultoria.html` tem uma seção de perguntas frequentes, com perguntas
+  tiradas das buscas reais e respostas só com o que o site já dizia. Falta
+  "quanto custa", que depende do Astênio.
+- O carrossel usa `inert` nos slides escondidos e os slides são `<div>`, não
+  `<li>` (exigência de acessibilidade do PageSpeed).

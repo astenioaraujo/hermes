@@ -14,7 +14,7 @@
 
   --text:          #1d1d1f;
   --text-dim:      #6e6e73;
-  --text-faint:    #86868b;
+  --text-faint:    #6b6b70;  /* 4,5:1 também sobre o fundo cinza */
   --accent:        #0071e3;
 
   /* Colhidos da própria arte do farol, para a citação conversar com ela */
@@ -617,6 +617,8 @@ figure.hero__citacao figcaption span{
 .services h3{ font-size:1.15rem; margin-bottom:10px; }
 .services p{ color:var(--text-dim); font-size:.94rem; }
 
+.texto h3{ margin:32px 0 8px; font-size:1.15rem; }
+
 /* ---------- Etapas da consultoria (consultoria.html) ----------
    Mesmo cartão das .services, mas com espaço para a lista do "o que fazemos";
    por isso duas colunas em vez de quatro. */
@@ -863,18 +865,20 @@ figure.hero__citacao figcaption span{
 
 /* Pontos */
 .carrossel__pontos{
-  display:flex; justify-content:center; flex-wrap:wrap; gap:10px;
-  margin-top:24px;
+  display:flex; justify-content:center; flex-wrap:wrap;
+  margin-top:16px;
 }
 .carrossel__pontos button{
-  width:8px; height:8px; padding:0;
+  /* Bolinha de 8px numa área de toque de 24px */
+  width:24px; height:24px; padding:8px;
   border:0; border-radius:50%;
-  background:var(--line-strong);
+  background-color:var(--line-strong);
+  background-clip:content-box;
   cursor:pointer;
   transition:background .25s var(--ease), transform .25s var(--ease);
 }
 .carrossel__pontos button[aria-selected="true"]{
-  background:var(--accent);
+  background-color:var(--accent);
   transform:scale(1.35);
 }
 
