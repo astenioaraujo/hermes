@@ -303,3 +303,7 @@ menu, fora do rodapé das outras páginas e com `noindex`.
   "quanto custa", que depende do Astênio.
 - O carrossel usa `inert` nos slides escondidos e os slides são `<div>`, não
   `<li>` (exigência de acessibilidade do PageSpeed).
+- Imagem de compartilhamento (WhatsApp etc.) da home, Sobre, Como funciona e
+  Blog: `img/compartilhar.jpg` (1200×630), com a foto real do Astênio e o logo.
+  A cena de reunião `img/produto-consultoria.*` era gerada por IA, com logo e
+  números que não são da Inovai: saiu do 1º slide e não deve voltar.
