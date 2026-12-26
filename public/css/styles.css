@@ -842,6 +842,34 @@ figure.hero__citacao figcaption span{
 .slide__texto h3{ margin-bottom:10px; font-size:clamp(1.2rem,2.2vw,1.5rem); }
 .slide__texto p{ color:var(--text-dim); font-size:.97rem; max-width:62ch; }
 
+/* Slide da consultoria: texto sobre o azul do farol + foto real, no mesmo
+   16:9 das imagens dos outros slides. O recuo à esquerda livra a seta. */
+.slide__retrato{
+  aspect-ratio:16/9;
+  display:grid;
+  grid-template-columns:1.2fr 1fr;
+  background:var(--marinho);
+  color:#fff;
+  overflow:hidden;
+}
+.slide__retrato picture{ display:block; min-height:0; }
+.slide__retrato img{ height:100%; object-fit:cover; object-position:50% 12%; }
+.slide__quem{
+  align-self:center;
+  padding:0 clamp(12px,4vw,56px) 0 clamp(56px,9vw,96px);
+}
+.slide__quem strong{
+  display:block;
+  font-size:clamp(1.3rem,5vw,3.4rem); line-height:1.08; letter-spacing:-.03em;
+}
+.slide__quem span{
+  display:block; margin-top:clamp(6px,1.2vw,14px);
+  font-size:clamp(.8rem,1.8vw,1.2rem); line-height:1.35;
+  color:#e6cd9c;
+}
+.slide__quem p{ margin:clamp(12px,2vw,24px) 0 0; font-size:1.05rem; color:rgba(255,255,255,.82); }
+@media (max-width:700px){ .slide__quem p{ display:none; } }
+
 /* Setas */
 .carrossel__seta{
   position:absolute; top:calc(50% - 60px);
